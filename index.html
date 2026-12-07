@@ -277,6 +277,20 @@
     border-top: 1px solid var(--rule);
   }
   .video-card .video-link:hover, .video-card .video-link:focus-visible { text-decoration: underline; }
+  .video-card .video-embed.short { padding-top: 177.78%; }
+  .video-card .video-cap { padding: 0.6rem 1rem 0.2rem; }
+  .video-card .video-cap h3 { font-size: 0.88rem; margin: 0.25rem 0 0; line-height: 1.3; }
+  .video-card .video-cap + .video-link { border-top: 0; padding-top: 0.3rem; }
+  .video-group {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-soft);
+    margin: 1.75rem 0 0.6rem;
+  }
+  .panel-head + .video-group { margin-top: 0; }
+  .card-row.shorts { grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); }
 
   footer {
     max-width: 64rem;
@@ -368,7 +382,7 @@
         <div class="yr num">2026</div>
         <div>
           <div class="title">Grouped Shapley Values and Nonlinear Machine Learning to Address Linkage Disequilibrium and Epistasis in GWAS</div>
-          <div class="venue">IEEE Int'l Conference on Machine Learning and Applications (ICMLA) — main track regular paper, 24.6% acceptance rate</div>
+          <div class="venue">IEEE Int'l Conference on Machine Learning and Applications (ICMLA) — main track regular paper, 24.6% acceptance rate &middot; <a href="https://ieeexplore.ieee.org/document/11760856" target="_blank" rel="noopener">IEEE Xplore</a></div>
         </div>
       </div>
       <div class="pub-row">
@@ -506,26 +520,165 @@
   <section id="videos">
     <div class="panel-head">
       <h2>Videos</h2>
-      <span class="sub">3 total</span>
+      <span class="sub">15 shown &middot; <a href="https://www.youtube.com/channel/UCJQQLDHlQazR-sFt1drT4-Q">full channel</a></span>
     </div>
+    <div class="video-group">Research &amp; pitch</div>
     <div class="card-row">
       <div class="card video-card">
         <div class="video-embed">
-          <iframe src="https://www.youtube-nocookie.com/embed/w638TnYQQ4U" title="Helen Qin video" loading="lazy" allowfullscreen></iframe>
+          <iframe src="https://www.youtube-nocookie.com/embed/w638TnYQQ4U" title="Evaluating a Malware Benchmark Dataset Using Neural Network Models and Shapley-Based Explainability" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Research</div>
+          <h3>Evaluating a Malware Benchmark Dataset Using Neural Network Models and Shapley-Based Explainability</h3>
         </div>
         <a class="video-link" href="https://youtu.be/w638TnYQQ4U">youtu.be/w638TnYQQ4U</a>
       </div>
       <div class="card video-card">
         <div class="video-embed">
-          <iframe src="https://www.youtube-nocookie.com/embed/O3Mz6AEKBY0" title="Helen Qin video" loading="lazy" allowfullscreen></iframe>
+          <iframe src="https://www.youtube-nocookie.com/embed/O3Mz6AEKBY0" title="From Pixel to Street: AI Traffic-Light Detection on the Edge" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Research</div>
+          <h3>From Pixel to Street: AI Traffic-Light Detection on the Edge</h3>
         </div>
         <a class="video-link" href="https://youtu.be/O3Mz6AEKBY0">youtu.be/O3Mz6AEKBY0</a>
       </div>
       <div class="card video-card">
         <div class="video-embed">
-          <iframe src="https://www.youtube-nocookie.com/embed/A6JZe2AD3xU" title="Helen Qin video" loading="lazy" allowfullscreen></iframe>
+          <iframe src="https://www.youtube-nocookie.com/embed/A6JZe2AD3xU" title="Talking Baobao Pitch Video" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Pitch</div>
+          <h3>Talking Baobao Pitch Video</h3>
         </div>
         <a class="video-link" href="https://youtu.be/A6JZe2AD3xU">youtu.be/A6JZe2AD3xU</a>
+      </div>
+    </div>
+    <div class="video-group">Teaching &mdash; Science Olympiad Div B lessons</div>
+    <div class="card-row">
+      <div class="card video-card">
+        <div class="video-embed">
+          <iframe src="https://www.youtube-nocookie.com/embed/09NtbJ-NmNs" title="How to Read a Pedigree: X-Linked Dominant, Step by Step" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Heredity</div>
+          <h3>How to Read a Pedigree: X-Linked Dominant, Step by Step</h3>
+        </div>
+        <a class="video-link" href="https://youtu.be/09NtbJ-NmNs">youtu.be/09NtbJ-NmNs</a>
+      </div>
+      <div class="card video-card">
+        <div class="video-embed">
+          <iframe src="https://www.youtube-nocookie.com/embed/rYnNWbJzR08" title="Kirchhoff&rsquo;s Laws, Step by Step" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Circuit Lab</div>
+          <h3>Kirchhoff&rsquo;s Laws, Step by Step</h3>
+        </div>
+        <a class="video-link" href="https://youtu.be/rYnNWbJzR08">youtu.be/rYnNWbJzR08</a>
+      </div>
+      <div class="card video-card">
+        <div class="video-embed">
+          <iframe src="https://www.youtube-nocookie.com/embed/C1WQx0hGAxI" title="Multimeter 101: Measure Volts, Ohms &amp; Amps" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Circuit Lab</div>
+          <h3>Multimeter 101: Measure Volts, Ohms &amp; Amps</h3>
+        </div>
+        <a class="video-link" href="https://youtu.be/C1WQx0hGAxI">youtu.be/C1WQx0hGAxI</a>
+      </div>
+    </div>
+    <div class="video-group">Teaching &mdash; 60-second shorts: heredity, anatomy, circuits, grammar, math, meteorology</div>
+    <div class="card-row shorts">
+      <div class="card video-card">
+        <div class="video-embed short">
+          <iframe src="https://www.youtube-nocookie.com/embed/CJ-vs9Gq-2Y" title="Punnett Square in 60 Seconds" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Heredity</div>
+          <h3>Punnett Square in 60 Seconds</h3>
+        </div>
+        <a class="video-link" href="https://youtube.com/shorts/CJ-vs9Gq-2Y">Watch short &rarr;</a>
+      </div>
+      <div class="card video-card">
+        <div class="video-embed short">
+          <iframe src="https://www.youtube-nocookie.com/embed/zBrxXZQAkSQ" title="Why Some Labs Are Yellow: Epistasis" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Heredity</div>
+          <h3>Why Some Labs Are Yellow: Epistasis</h3>
+        </div>
+        <a class="video-link" href="https://youtube.com/shorts/zBrxXZQAkSQ">Watch short &rarr;</a>
+      </div>
+      <div class="card video-card">
+        <div class="video-embed short">
+          <iframe src="https://www.youtube-nocookie.com/embed/ANfyvGI-jYc" title="How You Breathe: Your Diaphragm Pump" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Anatomy &amp; Physiology</div>
+          <h3>How You Breathe: Your Diaphragm Pump</h3>
+        </div>
+        <a class="video-link" href="https://youtube.com/shorts/ANfyvGI-jYc">Watch short &rarr;</a>
+      </div>
+      <div class="card video-card">
+        <div class="video-embed short">
+          <iframe src="https://www.youtube-nocookie.com/embed/by3lVUS3Og4" title="Ohm&rsquo;s Law: V = I &times; R Explained" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Circuit Lab</div>
+          <h3>Ohm&rsquo;s Law: V = I &times; R Explained</h3>
+        </div>
+        <a class="video-link" href="https://youtube.com/shorts/by3lVUS3Og4">Watch short &rarr;</a>
+      </div>
+      <div class="card video-card">
+        <div class="video-embed short">
+          <iframe src="https://www.youtube-nocookie.com/embed/i466LTd0G-k" title="Spot the Run-On Sentence" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Grammar</div>
+          <h3>Spot the Run-On Sentence</h3>
+        </div>
+        <a class="video-link" href="https://youtube.com/shorts/i466LTd0G-k">Watch short &rarr;</a>
+      </div>
+      <div class="card video-card">
+        <div class="video-embed short">
+          <iframe src="https://www.youtube-nocookie.com/embed/BwMai_Oi73s" title="Why Minus a Negative Is a Plus" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Math</div>
+          <h3>Why Minus a Negative Is a Plus</h3>
+        </div>
+        <a class="video-link" href="https://youtube.com/shorts/BwMai_Oi73s">Watch short &rarr;</a>
+      </div>
+      <div class="card video-card">
+        <div class="video-embed short">
+          <iframe src="https://www.youtube-nocookie.com/embed/DS-YmIfohhc" title="Solve Equations with a Balance Scale" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Math</div>
+          <h3>Solve Equations with a Balance Scale</h3>
+        </div>
+        <a class="video-link" href="https://youtube.com/shorts/DS-YmIfohhc">Watch short &rarr;</a>
+      </div>
+      <div class="card video-card">
+        <div class="video-embed short">
+          <iframe src="https://www.youtube-nocookie.com/embed/OM0EHsUmzgE" title="Read a Station Model in 60 Seconds" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Meteorology</div>
+          <h3>Read a Station Model in 60 Seconds</h3>
+        </div>
+        <a class="video-link" href="https://youtube.com/shorts/OM0EHsUmzgE">Watch short &rarr;</a>
+      </div>
+      <div class="card video-card">
+        <div class="video-embed short">
+          <iframe src="https://www.youtube-nocookie.com/embed/liNczpsT5V0" title="How Thunderstorms Are Born" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-cap">
+          <div class="when">Meteorology</div>
+          <h3>How Thunderstorms Are Born</h3>
+        </div>
+        <a class="video-link" href="https://youtube.com/shorts/liNczpsT5V0">Watch short &rarr;</a>
       </div>
     </div>
   </section>
